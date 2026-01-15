@@ -1,1 +1,1 @@
-# js-05-hw
+# goit-js-hw-05
